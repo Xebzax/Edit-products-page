@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mngti Apple Ke – Edit Product</title>
+<style>
+    body { margin:0; font-family:Arial; background:#F5F6FA; }
+    .header { background:white; padding:20px 30px; border-bottom:1px solid #E0E0E0; display:flex; justify-content:space-between; }
+    .logo { font-size:22px; font-weight:bold; }
+    .sidebar { width:250px; background:white; position:fixed; top:70px; left:0; height:100%; padding:25px; border-right:1px solid #E0E0E0; }
+    .sidebar a { display:block; padding:12px 0; color:#333; text-decoration:none; }
+    .content { margin-left:280px; padding:30px; }
+    .card { background:white; padding:20px; border-radius:10px; margin-bottom:20px; }
+    .field { margin-bottom:15px; }
+    input, select, textarea { width:100%; padding:12px; border-radius:6px; border:1px solid #ccc; }
+    .btn { background:#1A73E8; color:white; padding:12px 18px; border-radius:6px; border:none; cursor:pointer; }
+</style>
+</head>
+<body>
+
+<div class="header"><div class="logo">Mngti Apple Ke</div><div>Admin Panel</div></div>
+
+<div class="sidebar">
+<a href="#">Dashboard</a>
+<a href="#" style="color:#1A73E8;"><b>Products</b></a>
+<a href="#">Orders</a>
+<a href="#">Inventory</a>
+<a href="#">Settings</a>
+</div>
+
+<div class="content">
+<h2>Edit Product</h2>
+
+<div class="card">
+<div class="field">
+<label>Product Name</label>
+<input type="text" value="iPhone 12 Pro Max" />
+</div>
+
+<div class="field">
+<label>Category</label>
+<select><option>New</option><option selected>Refurbished</option><option>Ex-UK</option></select>
+</div>
+
+<div class="field">
+<label>Description</label>
+<textarea rows="5">Full description here...</textarea>
+</div>
+
+<div class="field">
+<label>Price (KES)</label>
+<input type="number" value="92000" />
+</div>
+
+<div class="field">
+<label>Stock</label>
+<input type="number" value="12" />
+</div>
+
+<button class="btn">Save Changes</button>
+</div>
+
+</div>
+</body>
+</html>
